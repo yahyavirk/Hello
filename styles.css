@@ -101,7 +101,7 @@ header{
 
 /* Projects Section */
 .projects {
-    max-width: 1200px;
+    max-width: 1000px;
     margin: 0 auto;
     padding: 6rem 2rem;
 }
@@ -115,13 +115,14 @@ header{
 
 .project-grid{
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 2rem;
 }
 
 .project-card {
     background-color: #1e293b;
     padding: 2rem;
+    cursor: pointer;
     border-radius: 8px;
     border: 1px solid #334155;
     transition: transform 0.3s ease, border-color 0.3s ease;
