@@ -4,8 +4,89 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>Hello, world</h1>
+
+    <!-- Logo and basic navtags in header -->
+    <header class="container" id="Header-container">
+
+        <nav class="navbar"><!-- navtags -->
+            <a href="index.html" class="logo"><span>Yahya Virk</span></a>
+
+            <ul class="nav-links">
+                <li><a href="about"><span>About</span></a></li>
+                <li><a href="#"><span>Projects</span></a></li>
+                <li><a href="#"><span>Contact</span></a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <!-- hero section -->
+     <main class="container"> 
+        <!--  about section -->
+        <section id="about" class="hero">
+
+            <div class="hero-content">
+                <h1>Hello, I'm <span class="hightlight">YAHYA</span></h1>
+                <h2>Web Application Developer</h2>
+                <p>I build robust, scalable, and user-friendly web applications. Specializing in turning complex problems into elegant digital solutions.</p>
+                <a href="#projects" class="btn">View My Work</a>
+            </div>
+
+        </section>
+
+        <!-- project section -->
+        <section id="project" class="Projects">
+
+            <h2>Featured Projects</h2>
+
+            <div class="project-grid">
+
+                <!-- project 1 -->
+                <div class="project-card">
+                    <h3>E-Commerce Platfrom</h3>
+                    <p>A full-stack web application featuring secure user authentication, product management, and payment gateway integration.</p>
+                    <span class="tech-stack">HTML • CSS • JavaScript • Node.js</span>
+                </div>
+
+                <!-- project 2 -->
+                <div class="project-card">
+                    <h3>Task Managment Dashbord</h3>
+                    <p>A real-time productivity app with kanban boards, task tracking, and team collaboration features.</p>
+                    <span class="tech-stack">React • Tailwind CSS • Firebase</span>
+                </div>
+
+                <!-- projecct 3 -->
+                <div class="project-card">
+                    <h3>API Analytics Tool</h3>
+                    <p>A developer tool designed to monitor, log, and visualize API performance metrics in real-time.</p>
+                    <span class="tech-stack">Vue.js • CSS • Python • PostgreSQL</span>
+                </div>
+
+            </div>
+
+        </section>
+    
+        <!-- contact section -->
+        <section class="contact" id="contact">
+            
+            <h2>Get In Touch</h2>
+            <p>Have an exciting project or opportunity you want to discuss? Let's talk!</p>
+            <form class="contact-form">
+                <input type="text" placeholder="Enter you'r name" required>
+                <input type="email" placeholder="Enteryou'r email" required>
+                <textarea name="contact_text_box" rows="5" placeholder="Your Massege" ></textarea>
+                <button type="submit" class="btn">Send Massege</button>
+            </form>
+        </section>
+
+     </main>
+     <!-- Footer -->
+
+    <footer>
+        <p>&copy; 2026 Yahya. All rights reserved.</p>
+    </footer>
 </body>
 </html>
